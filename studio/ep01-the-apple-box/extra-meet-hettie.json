@@ -1,0 +1,58 @@
+{
+ "title": "Meet Hettie",
+ "formats": [
+  "vertical"
+ ],
+ "fps": 30,
+ "voice": null,
+ "music": {
+  "generate": "playful",
+  "volume_db": 0
+ },
+ "transition": "dissolve",
+ "subtitles": true,
+ "finish": {
+  "vignette": 0.22,
+  "warmth": 0.04,
+  "grain": 3
+ },
+ "thumbnail": {
+  "shot": "X1",
+  "at": 0.5
+ },
+ "shots": [
+  {
+   "id": "X1",
+   "media": "shots/S06.mp4",
+   "audio": "audio/lines/S06.wav",
+   "keep_audio": true,
+   "audio_gain_db": -6,
+   "line": "She knew that Hettie the goose stole buttons, and hid them in the hay.",
+   "title": {
+    "text": "Meet Hettie",
+    "sub": "the button thief",
+    "at": 0.1,
+    "dur": 2.2,
+    "y": 0.22
+   }
+  },
+  {
+   "id": "X2",
+   "media": "shots/S01.jpg",
+   "move": "push_in",
+   "focus": [
+    0.6,
+    0.58
+   ],
+   "fx": "dust",
+   "duration": 3.2,
+   "title": {
+    "text": "But Grandpa's box hides bigger secrets",
+    "sub": "Willow Hill · Part 1 is on our profile",
+    "at": 0.2,
+    "dur": 2.9,
+    "y": 0.3
+   }
+  }
+ ]
+}

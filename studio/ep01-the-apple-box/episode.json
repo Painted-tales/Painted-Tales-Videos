@@ -1,0 +1,227 @@
+{
+ "title": "The Apple Box",
+ "formats": [
+  "vertical"
+ ],
+ "fps": 30,
+ "voice": null,
+ "music": {
+  "generate": "wistful",
+  "volume_db": 0
+ },
+ "transition": "dissolve",
+ "subtitles": true,
+ "finish": {
+  "vignette": 0.22,
+  "warmth": 0.04,
+  "grain": 3
+ },
+ "thumbnail": {
+  "shot": "S15",
+  "text": "The Apple Box",
+  "at": 0.5
+ },
+ "shots": [
+  {
+   "id": "S00",
+   "media": "shots/S16.mp4",
+   "trim": [
+    3.6,
+    5.3
+   ],
+   "keep_audio": true,
+   "audio_gain_db": -4,
+   "title": {
+    "text": "What's inside Grandpa's box?",
+    "sub": "Willow Hill · Part 1",
+    "at": 0.05,
+    "dur": 1.6,
+    "y": 0.3
+   }
+  },
+  {
+   "id": "S01",
+   "media": "shots/S01.jpg",
+   "audio": "audio/lines/S01.wav",
+   "move": "push_in",
+   "focus": [
+    0.6,
+    0.58
+   ],
+   "fx": "dust",
+   "line": "Grandpa Elias kept a box that nobody was allowed to open.",
+   "transition": "cut"
+  },
+  {
+   "id": "S02",
+   "media": "shots/S02.mp4",
+   "audio": "audio/lines/S02.wav",
+   "line": "Every morning, before the mist lifted from the valley, he took out one small thing, looked at it for a long time, and put it back.",
+   "keep_audio": true,
+   "audio_gain_db": -10
+  },
+  {
+   "id": "S03",
+   "media": "shots/S03.jpg",
+   "audio": "audio/lines/S03.wav",
+   "move": "push_in",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "line": "Nobody knew what was inside. Not even Mira."
+  },
+  {
+   "id": "S04",
+   "media": "shots/S04.mp4",
+   "audio": "audio/lines/S04.wav",
+   "transition": "dissolve",
+   "line": "And Mira knew everything about Willow Hill. Or she thought she did.",
+   "keep_audio": true,
+   "audio_gain_db": -10
+  },
+  {
+   "id": "S05",
+   "media": "shots/S05.jpg",
+   "audio": "audio/lines/S05.wav",
+   "move": "push_in",
+   "focus": [
+    0.52,
+    0.55
+   ],
+   "line": "She knew which apples were the sweetest, and which tree was the oldest."
+  },
+  {
+   "id": "S06",
+   "media": "shots/S06.mp4",
+   "audio": "audio/lines/S06.wav",
+   "line": "She knew that Hettie the goose stole buttons, and hid them in the hay.",
+   "keep_audio": true,
+   "audio_gain_db": -6
+  },
+  {
+   "id": "S07",
+   "media": "shots/S07.jpg",
+   "audio": "audio/lines/S07.wav",
+   "move": "pan_right",
+   "line": "\"What's in the box, Grandpa?\" she asked, for the hundredth time.",
+   "sub_y": 0.86
+  },
+  {
+   "id": "S08",
+   "media": "shots/S08.jpg",
+   "audio": "audio/lines/S08.wav",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "line": "Grandpa only smiled. \"Things that aren't quite ordinary,\" he said."
+  },
+  {
+   "id": "S09",
+   "media": "shots/S09.mp4",
+   "audio": "audio/lines/S09.wav",
+   "transition": "dip",
+   "line": "That night, the wind came over the hill, and the whole house creaked.",
+   "keep_audio": true,
+   "audio_gain_db": -4
+  },
+  {
+   "id": "S10",
+   "media": "shots/S10.mp4",
+   "audio": "audio/lines/S10.wav",
+   "line": "Mira couldn't sleep. She climbed the old stairs, one step at a time.",
+   "keep_audio": false,
+   "tail": 0.6
+  },
+  {
+   "id": "S11",
+   "media": "shots/S11.jpg",
+   "audio": "audio/lines/S11.wav",
+   "move": "push_in",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "fx": "dust",
+   "line": "In the loft, under the little round window, the box was waiting."
+  },
+  {
+   "id": "S12",
+   "media": "shots/S12.jpg",
+   "audio": "audio/lines/S12.wav",
+   "move": "push_in",
+   "focus": [
+    0.55,
+    0.58
+   ],
+   "transition": "cut",
+   "line": "It had a small brass lock."
+  },
+  {
+   "id": "S13",
+   "media": "shots/S13.jpg",
+   "audio": "audio/lines/S13.wav",
+   "move": "push_in",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "line": "Mira looked down at the key she had worn for as long as she could remember. Nobody had ever told her what it opened."
+  },
+  {
+   "id": "S14",
+   "media": "shots/S14.mp4",
+   "audio": "audio/lines/S14.wav",
+   "line": "She tried it. It fitted. The lock turned with a soft click.",
+   "trim": [
+    0.5,
+    5.9
+   ],
+   "keep_audio": true,
+   "audio_gain_db": -6,
+   "tail": 0.4
+  },
+  {
+   "id": "S15",
+   "media": "shots/S15.jpg",
+   "audio": "audio/lines/S15.wav",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": "fireflies",
+   "line": "Inside were dozens of small, strange things. A glove. A button. A letter. A tiny silver bell."
+  },
+  {
+   "id": "S16",
+   "media": "shots/S16.mp4",
+   "audio": "audio/lines/S16.wav",
+   "transition": "cut",
+   "line": "And then, all by itself... the bell began to ring.",
+   "trim": [
+    1.2,
+    7.9
+   ],
+   "keep_audio": true,
+   "audio_gain_db": -3,
+   "tail": 0.8
+  },
+  {
+   "id": "S17",
+   "media": "shots/S17.mp4",
+   "audio": "audio/lines/S17.wav",
+   "line": "Who is it ringing for? Follow for part two.",
+   "keep_audio": true,
+   "audio_gain_db": -8
+  }
+ ],
+ "end_card": {
+  "text": "Part 2 · Wednesday",
+  "sub": "Follow so you don't miss it",
+  "duration": 1.8,
+  "background": "blur-prev"
+ }
+}
