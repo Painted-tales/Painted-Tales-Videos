@@ -1,0 +1,58 @@
+{
+ "title": "Meet Mr Pell",
+ "formats": [
+  "vertical"
+ ],
+ "fps": 30,
+ "voice": null,
+ "music": {
+  "generate": "warm",
+  "volume_db": 0
+ },
+ "transition": "dissolve",
+ "subtitles": true,
+ "finish": {
+  "vignette": 0.22,
+  "warmth": 0.04,
+  "grain": 3
+ },
+ "thumbnail": {
+  "shot": "X1",
+  "at": 0.5
+ },
+ "shots": [
+  {
+   "id": "X1",
+   "media": "shots/S12.mp4",
+   "audio": "audio/lines/S11.wav",
+   "keep_audio": true,
+   "audio_gain_db": -6,
+   "line": "“I lost this,” he whispered, “when I was seven. Under the old apple tree.”",
+   "title": {
+    "text": "Meet Mr Pell",
+    "sub": "the baker of Mossbridge",
+    "at": 0.1,
+    "dur": 2.2,
+    "y": 0.22
+   }
+  },
+  {
+   "id": "X2",
+   "media": "shots/S15.jpg",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": "snow",
+   "duration": 3.2,
+   "title": {
+    "text": "The Old Tree isn't done yet",
+    "sub": "Willow Hill · Part 2 is on our profile",
+    "at": 0.2,
+    "dur": 2.9,
+    "y": 0.3
+   }
+  }
+ ]
+}

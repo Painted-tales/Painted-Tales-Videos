@@ -1,0 +1,166 @@
+{
+ "title": "The Silver Bell",
+ "formats": [
+  "vertical"
+ ],
+ "fps": 30,
+ "voice": {
+  "engine": "none"
+ },
+ "music": {
+  "generate": "wistful",
+  "seed": 7,
+  "volume_db": 0
+ },
+ "transition": "dissolve",
+ "subtitles": true,
+ "finish": {
+  "vignette": 0.22,
+  "warmth": 0.04,
+  "grain": 4.0
+ },
+ "thumbnail": {
+  "shot": "S13",
+  "text": "The Silver Bell"
+ },
+ "shots": [
+  {
+   "id": "FF",
+   "media": "shots/FF.mp4",
+   "trim": [
+    2.0,
+    3.8
+   ],
+   "keep_audio": true,
+   "title": {
+    "text": "Who is the bell ringing for?",
+    "sub": "Willow Hill · Part 2",
+    "at": 0.05,
+    "dur": 1.75,
+    "y": 0.22
+   }
+  },
+  {
+   "id": "S01",
+   "line": "Mira hardly slept. Whenever she held the little silver bell, it rang softly. When she put it down, it went quiet.",
+   "audio": "audio/lines/S01.wav",
+   "media": "shots/S01.mp4"
+  },
+  {
+   "id": "S02",
+   "line": "In the morning, Grandpa looked at the bell for a long time.",
+   "audio": "audio/lines/S02.wav",
+   "media": "shots/S02.jpg",
+   "fx": "dust"
+  },
+  {
+   "id": "S03",
+   "line": "“It's ready to go home,” he said, and he gently put it back in Mira's hand.",
+   "audio": "audio/lines/S03.wav",
+   "media": "shots/S03.jpg",
+   "fx": "dust"
+  },
+  {
+   "id": "S04",
+   "line": "Towards the valley, the bell rang. Towards the hill, it went quiet.",
+   "audio": "audio/lines/S04.wav",
+   "media": "shots/S04.mp4",
+   "keep_audio": true
+  },
+  {
+   "id": "S05",
+   "line": "So down the hill Mira went. And Hettie, who never missed anything shiny, came too.",
+   "audio": "audio/lines/S05.wav",
+   "media": "shots/S05.mp4",
+   "keep_audio": true
+  },
+  {
+   "id": "S06",
+   "line": "Over the old stone bridge, into Mossbridge.",
+   "audio": "audio/lines/S06.wav",
+   "media": "shots/S06.jpg"
+  },
+  {
+   "id": "S07",
+   "line": "The bell rang louder with every step...",
+   "audio": "audio/lines/S07.wav",
+   "media": "shots/S07.jpg"
+  },
+  {
+   "id": "S08",
+   "line": "...until, outside the little bakery on the corner, it stopped.",
+   "audio": "audio/lines/S08.wav",
+   "media": "shots/S08.jpg"
+  },
+  {
+   "id": "S09",
+   "line": "Inside, old Mr Pell was shaping bread, as he had for sixty years.",
+   "audio": "audio/lines/S09.wav",
+   "media": "shots/S09.jpg",
+   "fx": "dust"
+  },
+  {
+   "id": "S10",
+   "line": "Then he heard it. His hands stopped.",
+   "audio": "audio/lines/S10.wav",
+   "media": "shots/S10.mp4",
+   "keep_audio": true
+  },
+  {
+   "id": "S11",
+   "line": "“I lost this,” he whispered, “when I was seven. Under the old apple tree.”",
+   "audio": "audio/lines/S11.wav",
+   "media": "shots/S11.jpg",
+   "fx": "dust"
+  },
+  {
+   "id": "S12",
+   "line": "He rang it once, and for a moment he looked like a little boy again.",
+   "audio": "audio/lines/S12.wav",
+   "media": "shots/S12.mp4",
+   "keep_audio": true
+  },
+  {
+   "id": "S13",
+   "line": "Mira walked home with a warm loaf, and a feeling she couldn't quite name.",
+   "audio": "audio/lines/S13.wav",
+   "media": "shots/S13.jpg",
+   "fx": {
+    "type": "dust",
+    "amount": 0.5
+   }
+  },
+  {
+   "id": "S14",
+   "line": "At the top of the hill, the first snow was falling.",
+   "audio": "audio/lines/S14.wav",
+   "media": "shots/S14.mp4"
+  },
+  {
+   "id": "S15",
+   "line": "And under the Old Tree lay something that hadn't been there that morning.",
+   "audio": "audio/lines/S15.wav",
+   "media": "shots/S15.jpg",
+   "fx": "snow"
+  },
+  {
+   "id": "S16",
+   "line": "A glove. Small, and red...",
+   "audio": "audio/lines/S16.wav",
+   "media": "shots/S16.mp4"
+  },
+  {
+   "id": "S17",
+   "line": "...exactly like the one in the box. Whose is it? Follow for part three.",
+   "audio": "audio/lines/S17.wav",
+   "media": "shots/S17.mp4",
+   "tail": 1.0
+  }
+ ],
+ "end_card": {
+  "text": "Part 3 · Friday",
+  "sub": "Follow so you don't miss it",
+  "duration": 2.0
+ },
+ "_note": "S08 doorbell: after rendering, the sound of shots/S08-doorbell-sound.mp4 (first 5.4 s, -8 dB, 0.15 s fades) is added to mix.wav at S08's start. Slowed clips (S01, S04, S05, S16, S17) are stored already slowed."
+}
