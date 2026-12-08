@@ -1,0 +1,217 @@
+{
+ "title": "Hettie and the Shiny Thing",
+ "formats": [
+  "vertical"
+ ],
+ "fps": 30,
+ "voice": {
+  "engine": "none"
+ },
+ "music": {
+  "generate": "wistful",
+  "seed": 7,
+  "volume_db": 0
+ },
+ "transition": "dissolve",
+ "subtitles": true,
+ "finish": {
+  "vignette": 0.22,
+  "warmth": 0.04,
+  "grain": 4.0
+ },
+ "thumbnail": {
+  "shot": "S07",
+  "text": "Hettie and the Shiny Thing"
+ },
+ "end_card": {
+  "text": "Part 5 · Wednesday",
+  "sub": "Follow so you don't miss it",
+  "duration": 2.0
+ },
+ "shots": [
+  {
+   "id": "FF",
+   "media": "clips/S10.mp4",
+   "trim": [
+    3.6,
+    5.4
+   ],
+   "title": {
+    "text": "What is hiding in the willow?",
+    "sub": "Willow Hill · Part 4",
+    "at": 0.05,
+    "dur": 1.75,
+    "y": 0.22
+   }
+  },
+  {
+   "id": "S01",
+   "line": "The next morning, Wren was at the red door before breakfast, both red gloves on.",
+   "audio": "audio/lines/S01.wav",
+   "media": "media/S01_slow.mp4"
+  },
+  {
+   "id": "S02",
+   "line": "“Gran never says what her key opened,” she whispered. “Can I see yours?”",
+   "audio": "audio/lines/S02.wav",
+   "media": "shots/S02.jpg",
+   "fx": "dust",
+   "move": "hold"
+  },
+  {
+   "id": "S03",
+   "line": "Grandpa was at market, so Mira opened the apple box to show her.",
+   "audio": "audio/lines/S03.wav",
+   "media": "clips/S03.mp4",
+   "keep_audio": true,
+   "trim": [
+    0,
+    5.7
+   ]
+  },
+  {
+   "id": "S04",
+   "line": "Among the odd little things lay a brass button, winking in the light.",
+   "audio": "audio/lines/S04.wav",
+   "media": "clips/S04.mp4",
+   "trim": [
+    0,
+    5.5
+   ]
+  },
+  {
+   "id": "S05",
+   "line": "But somebody else had seen it wink.",
+   "audio": "audio/lines/S05.wav",
+   "media": "shots/S05.jpg",
+   "fx": "dust",
+   "move": "push_in",
+   "focus": [
+    0.4,
+    0.62
+   ]
+  },
+  {
+   "id": "S06",
+   "line": "Snap! Hettie grabbed the button and ran.",
+   "audio": "audio/lines/S06.wav",
+   "media": "clips/S06.mp4",
+   "keep_audio": true
+  },
+  {
+   "id": "S07",
+   "line": "Out of the kitchen, round the woodpile and through the hen house went the goose, with two girls behind her.",
+   "audio": "audio/lines/S07.wav",
+   "media": "clips/S07.mp4",
+   "keep_audio": true,
+   "trim": [
+    0,
+    6.6
+   ]
+  },
+  {
+   "id": "S08",
+   "line": "Wren dived. Mira slipped. Hettie didn't even slow down.",
+   "audio": "audio/lines/S08.wav",
+   "media": "clips/S08.mp4",
+   "keep_audio": true,
+   "trim": [
+    0,
+    5.6
+   ]
+  },
+  {
+   "id": "S09",
+   "line": "They followed her goose prints all the way down to the old willow.",
+   "audio": "audio/lines/S09.wav",
+   "media": "shots/S09.jpg",
+   "fx": "snow",
+   "move": "push_in",
+   "focus": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "id": "S10",
+   "line": "And in a hollow in its trunk, they found Hettie's secret treasure.",
+   "audio": "audio/lines/S10.wav",
+   "media": "clips/S10.mp4",
+   "trim": [
+    0,
+    5.2
+   ]
+  },
+  {
+   "id": "S11",
+   "line": "A teaspoon. A thimble. Three bottle tops. And the brass button.",
+   "audio": "audio/lines/S11.wav",
+   "media": "shots/S11.jpg",
+   "fx": "dust",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "id": "S12",
+   "line": "But underneath it all lay an old letter, yellow with age.",
+   "audio": "audio/lines/S12.wav",
+   "media": "shots/S12.jpg",
+   "fx": "dust",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "id": "S13",
+   "line": "On the front, in curly writing, was one name: Elias.",
+   "audio": "audio/lines/S13.wav",
+   "media": "shots/S13.jpg",
+   "fx": "snow",
+   "move": "hold"
+  },
+  {
+   "id": "S14",
+   "line": "“That's Grandpa,” Mira breathed. “How long has this been here?”",
+   "audio": "audio/lines/S14.wav",
+   "media": "shots/S14.jpg",
+   "fx": "snow",
+   "move": "push_in"
+  },
+  {
+   "id": "S15",
+   "line": "But Wren wasn't looking at the name. She was staring at the red wax seal: a tiny apple tree.",
+   "audio": "audio/lines/S15.wav",
+   "media": "clips/S15.mp4",
+   "trim": [
+    0,
+    7.4
+   ]
+  },
+  {
+   "id": "S16",
+   "line": "Her hands began to shake.",
+   "audio": "audio/lines/S16.wav",
+   "media": "shots/S16.jpg",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "fx": "snow"
+  },
+  {
+   "id": "S17",
+   "line": "“That seal is on Gran's old box,” she whispered. What does the letter say? Follow for part five.",
+   "audio": "audio/lines/S17.wav",
+   "media": "shots/S17.jpg",
+   "fx": "snow",
+   "move": "push_in",
+   "tail": 1.0
+  }
+ ]
+}
