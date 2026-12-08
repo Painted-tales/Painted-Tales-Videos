@@ -1,0 +1,4 @@
+S10: use 0-5.3 s only (curtain starts opening at 5.4 s), slow ~1.38x to fill 7.3 s
+S06_gemini_backup: use first ~3 s only (goose slides in, wings spread) before she spins; slow to fit 6.6 s if no better S06.
+S01, S05, S13: stills (Flow blocked S01 and S13; S05 warped). Snow fx + slow push-in.
+S06.mp4 (Flow Omni 5 s) chosen over the Gemini backup.

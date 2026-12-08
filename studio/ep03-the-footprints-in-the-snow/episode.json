@@ -1,0 +1,255 @@
+{
+ "title": "The Footprints in the Snow",
+ "formats": [
+  "vertical"
+ ],
+ "fps": 30,
+ "voice": {
+  "engine": "none"
+ },
+ "music": {
+  "generate": "wistful",
+  "seed": 7,
+  "volume_db": 0
+ },
+ "transition": "dissolve",
+ "subtitles": true,
+ "finish": {
+  "vignette": 0.22,
+  "warmth": 0.04,
+  "grain": 4.0
+ },
+ "thumbnail": {
+  "shot": "S12",
+  "text": "The Footprints in the Snow",
+  "at": 0.5
+ },
+ "shots": [
+  {
+   "id": "HOOK",
+   "media": "shots/S11.mp4",
+   "kind": "clip",
+   "trim": [
+    2.0,
+    3.8
+   ],
+   "duration": 1.8,
+   "title": {
+    "text": "Who lost the red glove?",
+    "sub": "Willow Hill \u00b7 Part 3",
+    "at": 0.05,
+    "dur": 1.75,
+    "y": 0.22
+   }
+  },
+  {
+   "id": "S01",
+   "media": "shots/S01.jpg",
+   "line": "Under the Old Tree, Mira picked up the little red glove. And in the fresh snow, tiny footprints led away from it.",
+   "audio": "voice/S01.wav",
+   "move": "push_in",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "fx": "snow"
+  },
+  {
+   "id": "S02",
+   "media": "shots/S02.jpg",
+   "line": "\"Someone was here today,\" Mira whispered, \"and lost it.\"",
+   "audio": "voice/S02.wav",
+   "move": "push_in",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": {
+    "type": "snow",
+    "amount": 0.6
+   }
+  },
+  {
+   "id": "S03",
+   "media": "shots/S03.jpg",
+   "line": "So Mira became a detective. Clue one: the footprints were small. Clue two: Hettie had walked all over them.",
+   "audio": "voice/S03.wav",
+   "move": "pan_right",
+   "fx": "snow",
+   "sub_y": 0.8
+  },
+  {
+   "id": "S04",
+   "media": "shots/S04.mp4",
+   "line": "Down through the frosty orchard they followed the trail.",
+   "audio": "voice/S04.wav",
+   "keep_audio": true,
+   "audio_gain_db": -4,
+   "tail": 1.3,
+   "trim": [
+    0,
+    4.95
+   ]
+  },
+  {
+   "id": "S05",
+   "media": "shots/S05.jpg",
+   "line": "But at the frozen stream, the footprints stopped.",
+   "audio": "voice/S05.wav",
+   "move": "push_in",
+   "focus": [
+    0.55,
+    0.75
+   ],
+   "fx": "snow"
+  },
+  {
+   "id": "S06",
+   "media": "shots/S06s.mp4",
+   "line": "Hettie marched onto the ice to help, and slid across on her tummy.",
+   "audio": "voice/S06.wav",
+   "keep_audio": true,
+   "audio_gain_db": -6,
+   "tail": 1.3
+  },
+  {
+   "id": "S07",
+   "media": "shots/S07.mp4",
+   "line": "And there, caught on the old willow, hung a tiny red thread.",
+   "audio": "voice/S07.wav",
+   "keep_audio": true,
+   "audio_gain_db": -10,
+   "trim": [
+    0,
+    6.1499999999999995
+   ]
+  },
+  {
+   "id": "S08",
+   "media": "shots/S08.png",
+   "line": "It led them to the old mill, empty for years.",
+   "audio": "voice/S08.wav",
+   "move": "push_in",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": "snow"
+  },
+  {
+   "id": "S09",
+   "media": "shots/S09.mp4",
+   "line": "Yet tonight, smoke curled from its chimney.",
+   "audio": "voice/S09.wav",
+   "keep_audio": true,
+   "audio_gain_db": -12,
+   "trim": [
+    3.0,
+    6.67
+   ]
+  },
+  {
+   "id": "S10",
+   "media": "shots/S10s.mp4",
+   "line": "Mira knocked three times. Nobody answered. But a curtain moved.",
+   "audio": "voice/S10.wav",
+   "keep_audio": true,
+   "audio_gain_db": -4
+  },
+  {
+   "id": "S11",
+   "media": "shots/S11.mp4",
+   "line": "Then the door opened a crack, and one dark eye peeked out.",
+   "audio": "voice/S11.wav",
+   "keep_audio": true,
+   "audio_gain_db": -6,
+   "trim": [
+    0,
+    5.84
+   ]
+  },
+  {
+   "id": "S12",
+   "media": "shots/S12.jpg",
+   "line": "A girl stood there in a patched coat, one hand red with cold.",
+   "audio": "voice/S12.wav",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": {
+    "type": "snow",
+    "amount": 0.5
+   }
+  },
+  {
+   "id": "S13",
+   "media": "shots/S13.jpg",
+   "line": "Mira held up the glove. \"I lost it at the big tree,\" the girl gasped.",
+   "audio": "voice/S13.wav",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": {
+    "type": "snow",
+    "amount": 0.5
+   }
+  },
+  {
+   "id": "S14",
+   "media": "shots/S14.jpg",
+   "line": "Her name was Wren. She had moved in yesterday, and knew nobody.",
+   "audio": "voice/S14.wav",
+   "move": "pull_out",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "fx": "dust"
+  },
+  {
+   "id": "S15",
+   "media": "shots/S15.mp4",
+   "line": "The glove fitted perfectly. Then Wren noticed the key around Mira's neck.",
+   "audio": "voice/S15.wav",
+   "keep_audio": true,
+   "audio_gain_db": -10,
+   "trim": [
+    0,
+    5.93
+   ]
+  },
+  {
+   "id": "S16",
+   "media": "shots/S16.jpg",
+   "line": "Her smile vanished.",
+   "audio": "voice/S16.wav",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "strength": 0.8
+  },
+  {
+   "id": "S17",
+   "media": "shots/S17.jpg",
+   "line": "\"My grandmother had a key just like that,\" she whispered. Who is Wren? Follow for part four.",
+   "audio": "voice/S17.wav",
+   "move": "push_in",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "tail": 1.0
+  }
+ ],
+ "end_card": {
+  "text": "Part 4 \u00b7 Monday",
+  "sub": "Follow so you don't miss it",
+  "duration": 2.0
+ }
+}
