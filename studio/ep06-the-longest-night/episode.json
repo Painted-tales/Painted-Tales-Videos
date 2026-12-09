@@ -1,0 +1,260 @@
+{
+ "title": "Willow Hill 6 - The Longest Night",
+ "formats": [
+  "vertical"
+ ],
+ "fps": 30,
+ "voice": {
+  "engine": "none"
+ },
+ "music": {
+  "generate": "wistful",
+  "seed": 7,
+  "volume_db": 0
+ },
+ "transition": "dissolve",
+ "subtitles": true,
+ "finish": {
+  "vignette": 0.22,
+  "warmth": 0.04,
+  "grain": 4.0
+ },
+ "thumbnail": {
+  "shot": "S13",
+  "text": "The Longest Night",
+  "at": 0.5
+ },
+ "shots": [
+  {
+   "id": "S00",
+   "media": "shots/S14.mp4",
+   "trim": [
+    0.0,
+    1.8
+   ],
+   "duration": 1.8,
+   "title": {
+    "text": "What did Grandma Rose leave in the tree?",
+    "sub": "Willow Hill · Part 6",
+    "at": 0.05,
+    "dur": 1.75,
+    "y": 0.22
+   }
+  },
+  {
+   "id": "S01",
+   "media": "shots/S01.jpg",
+   "move": "push_in",
+   "focus": [
+    0.38,
+    0.6
+   ],
+   "fx": "snow",
+   "line": "The lantern on the hill was Wren's gran, Nell, home after fifty years.",
+   "audio": "vo/S01.wav"
+  },
+  {
+   "id": "S02",
+   "media": "shots/S02.mp4",
+   "keep_audio": true,
+   "line": "The next night was midwinter, and the whole village climbed the hill with lanterns.",
+   "audio": "vo/S02.wav"
+  },
+  {
+   "id": "S03",
+   "media": "shots/S03.mp4",
+   "keep_audio": true,
+   "audio_gain_db": -6,
+   "line": "Hettie marched at the front, as if it had all been her idea.",
+   "audio": "vo/S03.wav"
+  },
+  {
+   "id": "S04",
+   "media": "shots/S04.mp4",
+   "keep_audio": true,
+   "audio_gain_db": -6,
+   "line": "Under the Old Tree, Grandpa broke the seal at last.",
+   "audio": "vo/S04.wav"
+  },
+  {
+   "id": "S05",
+   "media": "shots/S05.jpg",
+   "move": "push_in",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "fx": "snow",
+   "line": "\"Rose and I made the box as girls,\" he read. \"One box, two keys, for both our families.\"",
+   "audio": "vo/S05.wav"
+  },
+  {
+   "id": "S06",
+   "media": "shots/S06.jpg",
+   "move": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": "snow",
+   "line": "\"Rose left something in the Old Tree for you. Only our two keys together can open it.\"",
+   "audio": "vo/S06.wav"
+  },
+  {
+   "id": "S07",
+   "media": "shots/S07slow.mp4",
+   "keep_audio": true,
+   "audio_gain_db": -10,
+   "line": "\"I never dared to send this, so I hid it in our willow.\" Grandpa never looked in the willow. Hettie did.",
+   "audio": "vo/S07.wav"
+  },
+  {
+   "id": "S08",
+   "media": "shots/S08.mp4",
+   "keep_audio": true,
+   "line": "Under the snow on the trunk, Mira found a tiny keyhole.",
+   "audio": "vo/S08.wav"
+  },
+  {
+   "id": "S09",
+   "media": "shots/S09.jpg",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "strength": 1.2,
+   "line": "The girls turned the joined key together.",
+   "audio": "vo/S09.wav"
+  },
+  {
+   "id": "S10",
+   "media": "shots/S10.jpg",
+   "move": "push_in",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "fx": {
+    "type": "dust",
+    "amount": 0.5
+   },
+   "line": "Inside lay a dried apple blossom, and a tiny painting of Rose, laughing under this very tree.",
+   "audio": "vo/S10.wav"
+  },
+  {
+   "id": "S11",
+   "media": "shots/S11.jpg",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "fx": "snow",
+   "line": "Grandpa's hands shook. Every morning for years, he had looked at one dried blossom from the box. This was its twin.",
+   "audio": "vo/S11.wav"
+  },
+  {
+   "id": "S12",
+   "media": "shots/S12.jpg",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": "snow",
+   "line": "\"We picked them together,\" he whispered, \"the day we met.\"",
+   "audio": "vo/S12.wav"
+  },
+  {
+   "id": "S13",
+   "media": "shots/S13.mp4",
+   "keep_audio": true,
+   "line": "Then a warm wind swept the hill, and in the middle of winter, the Old Tree bloomed.",
+   "audio": "vo/S13.wav"
+  },
+  {
+   "id": "S14",
+   "media": "shots/S14slow.mp4",
+   "line": "Pink and white blossom opened on every branch, glowing under a hundred lanterns.",
+   "audio": "vo/S14.wav"
+  },
+  {
+   "id": "S15",
+   "media": "shots/S15.mp4",
+   "line": "Mira and Wren held hands. From that night on, the apple box belonged to them both.",
+   "audio": "vo/S15.wav"
+  },
+  {
+   "id": "S16",
+   "media": "shots/S16.mp4",
+   "keep_audio": true,
+   "audio_gain_db": -6,
+   "line": "Then one last thing dropped from the branches. Hettie got there first, of course.",
+   "audio": "vo/S16.wav",
+   "sub_y": 0.34
+  },
+  {
+   "id": "S17",
+   "media": "shots/S17.jpg",
+   "move": "push_in",
+   "focus": [
+    0.4,
+    0.62
+   ],
+   "fx": {
+    "type": "snow",
+    "amount": 0.5
+   },
+   "line": "A tiny tin lantern, glowing warm.",
+   "audio": "vo/S17.wav"
+  },
+  {
+   "id": "S17b",
+   "media": "shots/S12.jpg",
+   "move": "pull_out",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "fx": "snow",
+   "line": "Grandpa laughed through his tears. \"Rose always said she'd leave a light on for me.\"",
+   "audio": "vo/S17b.wav"
+  },
+  {
+   "id": "S17c",
+   "media": "shots/S13.mp4",
+   "line": "And on Willow Hill, it has never gone out since.",
+   "audio": "vo/S17c.wav",
+   "trim": [
+    3.0,
+    8.0
+   ]
+  },
+  {
+   "id": "S17d",
+   "media": "shots/S14.jpg",
+   "move": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "transition": "dissolve",
+   "tail": 1.0,
+   "title": {
+    "text": "The End",
+    "sub": "Willow Hill",
+    "at": 0.3,
+    "dur": 4.0,
+    "y": 0.22
+   },
+   "line": "The end. Follow Painted Tales for our next story.",
+   "audio": "vo/S17d.wav"
+  }
+ ],
+ "end_card": {
+  "text": "Thank you for watching",
+  "sub": "Follow Painted Tales for our next story",
+  "duration": 2.5
+ }
+}
