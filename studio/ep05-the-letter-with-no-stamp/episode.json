@@ -1,0 +1,210 @@
+{
+ "title": "The Letter with No Stamp",
+ "formats": [
+  "vertical"
+ ],
+ "fps": 30,
+ "voice": {
+  "engine": "none"
+ },
+ "music": {
+  "generate": "wistful",
+  "seed": 7,
+  "volume_db": 0
+ },
+ "transition": "dissolve",
+ "subtitles": true,
+ "finish": {
+  "vignette": 0.22,
+  "warmth": 0.04,
+  "grain": 4.0
+ },
+ "thumbnail": {
+  "shot": "S16",
+  "text": "The Letter with No Stamp"
+ },
+ "end_card": {
+  "text": "Part 6 · Friday",
+  "sub": "Follow so you don't miss it",
+  "duration": 2.0
+ },
+ "shots": [
+  {
+   "id": "FF",
+   "media": "clips/S16.mp4",
+   "trim": [
+    0.6,
+    2.4
+   ],
+   "title": {
+    "text": "What do two keys open?",
+    "sub": "Willow Hill · Part 5",
+    "at": 0.05,
+    "dur": 1.75,
+    "y": 0.22
+   }
+  },
+  {
+   "id": "S01",
+   "line": "That afternoon, the girls took the willow letter up to the loft.",
+   "audio": "audio/lines/S01.wav",
+   "media": "clips/S01.mp4",
+   "trim": [
+    0,
+    5.4
+   ]
+  },
+  {
+   "id": "S02",
+   "line": "Mira opened the apple box and lifted out the old bundle of letters.",
+   "audio": "audio/lines/S02.wav",
+   "media": "media/S02_slow.mp4"
+  },
+  {
+   "id": "S03",
+   "line": "Hettie had followed them up the ladder. She grabbed the string and pulled.",
+   "audio": "audio/lines/S03.wav",
+   "media": "media/S03_slow.mp4",
+   "keep_audio": true,
+   "tail": 0.9
+  },
+  {
+   "id": "S04",
+   "line": "Letters flew everywhere.",
+   "audio": "audio/lines/S04.wav",
+   "media": "clips/S03.mp4",
+   "trim": [
+    4.2,
+    7.4
+   ],
+   "keep_audio": true
+  },
+  {
+   "id": "S05",
+   "line": "And every single one was sealed with the same red wax apple tree.",
+   "audio": "audio/lines/S05.wav",
+   "media": "shots/S05.jpg",
+   "fx": "dust",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "S06",
+   "line": "“That's Gran's writing,” Wren breathed. “She wrote to your grandpa. For years.”",
+   "audio": "audio/lines/S06.wav",
+   "media": "clips/S06.mp4",
+   "trim": [
+    0,
+    6.4
+   ]
+  },
+  {
+   "id": "S07",
+   "line": "The old letters had all come by post.",
+   "audio": "audio/lines/S07.wav",
+   "media": "shots/S07.jpg",
+   "fx": "dust",
+   "move": "push_in",
+   "focus": [
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "id": "S08",
+   "line": "But the willow letter had no stamp. It had never been posted, and never been opened.",
+   "audio": "audio/lines/S08.wav",
+   "media": "shots/S08.jpg",
+   "fx": "dust",
+   "move": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "S09",
+   "line": "Downstairs, the red door creaked. Grandpa was home.",
+   "audio": "audio/lines/S09.wav",
+   "media": "media/S09_slow.mp4",
+   "keep_audio": true,
+   "tail": 1.0
+  },
+  {
+   "id": "S10",
+   "line": "He climbed into the loft, saw the letters on the floor, and stopped.",
+   "audio": "audio/lines/S10.wav",
+   "media": "clips/S10.mp4",
+   "tail": 0.8
+  },
+  {
+   "id": "S11",
+   "line": "Without a word, Mira held out the letter from the willow.",
+   "audio": "audio/lines/S11.wav",
+   "media": "shots/S11.jpg",
+   "fx": "dust",
+   "move": "push_in",
+   "focus": [
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "id": "S12",
+   "line": "Grandpa went very still. He touched the apple-tree seal, but he didn't open it.",
+   "audio": "audio/lines/S12.wav",
+   "media": "clips/S12.mp4"
+  },
+  {
+   "id": "S13",
+   "line": "“Not yet,” he said softly. “On midwinter night, when the whole village walks up to the Old Tree.”",
+   "audio": "audio/lines/S13.wav",
+   "media": "shots/S13.jpg",
+   "fx": "dust",
+   "move": "push_in",
+   "focus": [
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "id": "S14",
+   "line": "That night, Wren ran home to the old mill, where she lived with her gran, and asked for the key.",
+   "audio": "audio/lines/S14.wav",
+   "media": "media/S14_slow.mp4",
+   "keep_audio": true
+  },
+  {
+   "id": "S15",
+   "line": "Gran handed it over without a single question. By candlelight, the girls laid the two keys side by side.",
+   "audio": "audio/lines/S15.wav",
+   "media": "clips/S15.mp4",
+   "trim": [
+    1.5,
+    9.0
+   ]
+  },
+  {
+   "id": "S16",
+   "line": "Click. They fitted together, as if they had always been one key.",
+   "audio": "audio/lines/S16.wav",
+   "media": "clips/S16.mp4",
+   "trim": [
+    0,
+    6.0
+   ],
+   "keep_audio": true,
+   "tail": 0.9
+  },
+  {
+   "id": "S17",
+   "line": "Then, through the round window, Mira saw a lantern moving up the hill to the Old Tree. Who is out there? Follow for part six.",
+   "audio": "audio/lines/S17.wav",
+   "media": "media/S17_slow.mp4",
+   "tail": 1.0
+  }
+ ]
+}
